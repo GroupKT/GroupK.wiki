@@ -1,2 +1,2 @@
-Welcome to the GroupK wiki!
+Trang truyền thông
 https://www.facebook.com/Nh%C3%A0-S%C3%A1ch-Kim-%C4%90%E1%BB%93ng-438016783240286/
